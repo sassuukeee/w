@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: blanchedalmond;
+        }
+
+
+        h1 {
+            color: rgb(255, 0, 128);
+            font-size: 50px;
+            text-align: center;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            animation-delay: 0.3s popup 1s ease;
+            animation-iteration-count: 2;
+            position: absolute;
+
+
+        }
+
+        .pop {
+            animation: pop 1s ease-in-out forwards;
+            transform: translateY(50px) scale(0.8);
+        }
+
+        @keyframes popup {
+            0% {
+                opacity: 0;
+                transform: translateY(50px) scale(0.8);
+
+            }
+
+            60% {
+                opacity: 1;
+                transform: translateY(-10px) scale(1.1);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        p{
+            color: rgb(255, 0, 128);
+            font-size: 20px;
+            text-align: center;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            position: absolute;
+            top: 184px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-transform: capitalize;
+            border: 2px solid rgb(255, 0, 128);
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 10px rgb(255, 0, 128);
+        }
+        .btn{
+            display: block;
+            position: absolute;
+            top: 700px;
+            left: 80%;
+            text-decoration: none;
+            border: 2px solid blanchedalmond;
+            padding: 10px 10px;
+            border-radius: 20px;
+            background-color: rgb(255, 0, 128);
+            animation: all 0.3s ease;
+            color:black;
+        }
+        a:hover{
+            background-color: red;
+            transform: scale(1.1);
+
+        }
+        .hearts span{
+            position: absolute;
+            bottom: -50px;
+            font-size: 30px;
+            animation: float 5s linear infinite;
+
+        }
+        .hearts span:nth-child(2){
+            left:50%;
+            animation-delay: 2s;
+
+        }
+        .hearts span:nth-child(3){
+            left:80%;
+            animation-delay: 3s;
+
+        }
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-200px);
+                opacity: 0;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1 class="pop">
+        Im so sorryyyyyyy bhavyaa😭😭😭
+    </h1>
+    <p>
+        Im so sorryyyyyyy bhavyaaa ikk meinee gatii kii haiii im so soryyyyyyy for thst bhavyaaa yrr tumhe kitna hurt
+        krta huna mei haina yrr im so sorryyyyy for that yrrrr sorryyyy isme emojis nai hai kyuki mei laptop se type
+        krra mrko emoji use krna ni ata isliye im so sorryyyyyy bhavya mei maafi chahta hu meine tumhe btaya nahi ki mei
+        bahar jara yr hamesha ka haina mera yee??🫠 haina yrrr im so sortytttyyy yrrrrr bhavyaa.... </p>
+        
+        <a class="btn"href="ext.html">NEXT...</a>
+        <div class="hearts">
+<span>
+    💗
+</span>
+<span>
+    💗
+</span>
+<span>
+    
+    💗
+</span>
+</div>
+</body>
+
+</html>
